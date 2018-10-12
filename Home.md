@@ -1,17 +1,19 @@
 # Meeting Friday October 12, 2018
-## Apoorv, David, Rentian Attended, others had schedule conflicts
+## Apoorv, David, Rentian, Elliot Attended, others had schedule conflicts
 ### Finalizing Project Scopes
 
 ###### Project: 
-- A web application that creates data reports the user which is a content creator. The user can customize what data they want to see from different sources, such as Twitter, Facebook, etc. The user can choose how data is processed with sentiment analysis. 
-- Another possibility is automated actions. So if something goes viral, they will get an automatic update text.
-- Angular works best with RESTful APIs
-- Might want to focus on real time application
-- So far the we have no back-end, if we do build one we need to construct an API
-- Do we want a sign-in page
+- A web application that creates data reports for content creators. The user can customize what data sources they want to include, such as Twitter, Facebook, Yelp, Google Review, etc., to be used in sentiment analysis.
+- The user can choose what topics he/she wants to search
+- The user can customize how sentiment analysis is done
+- The user can opt to receive real-time updates for a specific trend
+- We keep track of user-accounts, so that user can see their past sentiment analysis history and results. Also, we can send them real-time updates based on this.
+- The user must be signed in to use our App.
 
-###### Techinical Specifications:
-- Web Application, JavaScript, HTML, Angular5/Node JS
-- Google Blockly Interface
-- APIs for Twitter, Facebook, etc.
+###### Technical Specifications:
+- Web Application, Java/TypeScript, HTML, Angular 5/NodeJS
+- We will use Firebase for storing user information and past queries/results
+- Sentiment Analysis will be done in R, with help from Lexicons [+/-]
+- Users will customize analysis with Blockly (from which Scratch was built) blocks
+- APIs for Twitter, Facebook, Yelp, Google Review, etc.
 
