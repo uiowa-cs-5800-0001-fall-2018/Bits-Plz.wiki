@@ -1,0 +1,4 @@
+- Necessity of a backend (Node JS)
+- Finalize user stories
+- Assign stories to each member (each data source API can be a single service, united with a single data source model)
+- spend rest of the scheduled meeting time on group coding
